@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "Marcos Bonfim",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -37.8, "left": 47.4, "attrs": {} },
+    { "type": "wokwi-ds18b20", "id": "temp1", "top": 66.07, "left": 119.28, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 61.85,
+      "left": 190.6,
+      "rotate": 180,
+      "attrs": { "value": "4700" }
+    },
+    { "type": "wokwi-ds1307", "id": "rtc1", "top": 4.2, "left": -86.3, "attrs": {} }
+  ],
+  "connections": [
+    [ "temp1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "temp1:GND", "uno:GND.3", "black", [ "v0" ] ],
+    [ "temp1:DQ", "uno:2", "green", [ "v0" ] ],
+    [ "r1:1", "uno:2", "green", [ "v0" ] ],
+    [ "r1:2", "uno:5V", "green", [ "v0" ] ],
+    [ "rtc1:GND", "uno:GND.1", "black", [ "h0" ] ],
+    [ "rtc1:SDA", "uno:A4", "green", [ "h0" ] ],
+    [ "rtc1:SCL", "uno:A5", "green", [ "h0" ] ],
+    [ "rtc1:5V", "uno:5V", "red", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
