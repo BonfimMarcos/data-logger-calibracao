@@ -4,7 +4,7 @@ Simulação em Arduino de um registrador de temperatura com **data e hora**, com
 
 Projeto desenvolvido a partir da minha experiência profissional com calibração, segurança elétrica e manutenção de equipamentos médicos, aplicada a um contexto de sistemas embarcados.
 
-▶️ **Simulação online (Wokwi):** [COLE AQUI O LINK DO WOKWI]
+▶️ **Simulação online (Wokwi):** (https://wokwi.com/projects/482404721965715457)
 
 ![Simulação no Wokwi](docs/simulacao.png)
 
