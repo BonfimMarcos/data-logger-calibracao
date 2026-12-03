@@ -110,7 +110,7 @@ Arduino (C++), Wokwi, bibliotecas OneWire, DallasTemperature e RTClib.
 
 ## Autor
 
-Marcos Bonfim de Souza: [LINK DO SEU LINKEDIN]
+Marcos Bonfim de Souza: (https://www.linkedin.com/in/marcosbonfim/)
 
 ## Licença
 
