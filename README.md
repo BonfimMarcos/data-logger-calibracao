@@ -6,7 +6,7 @@ Projeto desenvolvido a partir da minha experiência profissional com calibraçã
 
 ▶️ **Simulação online (Wokwi):** (https://wokwi.com/projects/482404721965715457)
 
-![Simulação no Wokwi](docs/simulacao.png)
+![Simulação no Wokwi](simulacao.png)
 
 ## Objetivo
 
